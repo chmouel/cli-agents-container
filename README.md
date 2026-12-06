@@ -31,7 +31,7 @@ Automated daily builds of an Ubuntu-based Docker image with popular AI coding as
 | jq | jq-1.8.2 |
 | shellcheck | 0.11.0 |
 
-_Last updated: 2026-12-05T10:40:24Z_
+_Last updated: 2026-12-06T10:13:27Z_
 <!-- versions-end -->
 
 ## Usage
