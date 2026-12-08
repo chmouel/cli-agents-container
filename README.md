@@ -16,14 +16,14 @@ Automated daily builds of an Ubuntu-based Docker image with popular AI coding as
 |------|---------|
 | node | 20.19.1 |
 | codex | codex-cli 0.174.0 |
-| claude | 2.1.337 (Claude Code) |
-| gemini | 0.72.0 |
-| opencode | opencode v2.4.5 |
-| copilot | GitHub Copilot CLI 1.0.121. |
+| claude | 2.1.339 (Claude Code) |
+| gemini | 0.72.1 |
+| opencode | opencode v2.4.6 |
+| copilot | GitHub Copilot CLI 1.0.122. |
 | sg | ======================================================================== |
 | yq | yq (https://github.com/mikefarah/yq/) version v4.54.3 |
 | gh | gh version 2.105.0 (2026-11-17) |
-| glab | glab 1.135.0 (97b6c4d83) |
+| glab | glab 1.136.0 (bf1be9739) |
 | kubectl | Client Version: v1.37.3 |
 | stern | version: 1.35.0 |
 | rg | ripgrep 15.2.0 |
@@ -31,7 +31,7 @@ Automated daily builds of an Ubuntu-based Docker image with popular AI coding as
 | jq | jq-1.8.2 |
 | shellcheck | 0.11.0 |
 
-_Last updated: 2026-12-06T10:13:27Z_
+_Last updated: 2026-12-08T13:13:08Z_
 <!-- versions-end -->
 
 ## Usage
