@@ -18,7 +18,7 @@ Automated daily builds of an Ubuntu-based Docker image with popular AI coding as
 | codex | codex-cli 0.180.0 |
 | claude | 2.1.358 (Claude Code) |
 | gemini | 0.74.1 |
-| opencode | opencode v2.6.7 |
+| opencode | opencode v2.7.0 |
 | copilot | GitHub Copilot CLI 1.0.129. |
 | sg | ======================================================================== |
 | yq | yq (https://github.com/mikefarah/yq/) version v4.55.1 |
@@ -31,7 +31,7 @@ Automated daily builds of an Ubuntu-based Docker image with popular AI coding as
 | jq | jq-1.8.2 |
 | shellcheck | 0.11.0 |
 
-_Last updated: 2026-12-28T10:31:04Z_
+_Last updated: 2026-12-29T09:28:45Z_
 <!-- versions-end -->
 
 ## Usage
